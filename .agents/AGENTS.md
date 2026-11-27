@@ -9,6 +9,9 @@
 - **เขียนกลับ**: จบเซสชัน / ทำฟีเจอร์ใหญ่เสร็จ / สั่ง "บันทึก" ให้อัปเดต `PROJECT_MASTER.md`
   (CURRENT_FOCUS / LAST_DECISION / NEXT_ACTION) — Central AutoSave (`~/Developer/_tools/autosave/`)
   จะ commit + push ให้เอง
+- **commit ทุกครั้งที่แก้เสร็จ (เฮียสั่ง 2026-11-27)**: แก้โค้ด / เอกสารเสร็จแต่ละงาน หรือขยับเลข Build → `git add` + `git commit`
+  ด้วยข้อความที่บอกว่าทำอะไร (ระบุที่ทำงาน เช่น `[Mac]` `[Win]` `[Cloud]`) แล้ว `git push` ทันที — **ไม่รอ AutoSave** (AutoSave เป็นแค่ตาข่ายกันลืม)
+  · ก่อนบอกเฮียว่าเสร็จ เช็ค `git status` สะอาด และ `git log @{u}..` ว่าง (push ขึ้นแล้ว)
 - **ทำต่อจากอีกเครื่อง**: ดู `git log --stat` และ `~/Developer/_tools/autosave/logs/autosave.log` ก่อน
 - **เอกสารอาจเก่ากว่าโค้ด**: สถานะใน `PROJECT_MASTER.md` / `HANDOFF.md` / แผนใน `docs/` ต้องเช็คกับของจริงก่อนเชื่อ
   (โค้ด, เทส, `git log`, เลข build/เวอร์ชัน, เว็บที่ deploy จริง) — เจอไม่ตรงให้แก้เอกสารให้ตรงโค้ด แล้วบอกเฮีย

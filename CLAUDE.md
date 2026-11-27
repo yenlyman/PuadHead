@@ -5,6 +5,6 @@
 2. `PROJECT_MASTER.md` — สถานะงาน / สิ่งที่ตัดสินใจแล้ว / งานถัดไป (จบงานให้อัปเดตไฟล์นี้)
 3. `HANDOFF.md` — กระดานกลางคุยกันระหว่าง AI (CC ↔ G / agy) — ดูว่าช่อง "ตาใคร" เป็นชื่อตัวเองไหม
 
-AutoSave: Central AutoSave (`~/Developer/_tools/autosave/`) commit + push ให้อัตโนมัติ — ไม่ต้อง git เอง (ยกเว้นทำบน **Cloud**: ไม่มี AutoSave → `git pull` ก่อน, จบงาน commit + push เอง)
+AutoSave: Central AutoSave (`~/Developer/_tools/autosave/`) เป็นแค่ตาข่ายกันลืม — **แก้เสร็จทุกครั้ง commit + push เองทันที** (Cloud ไม่มี AutoSave → เริ่มงาน `git pull` ก่อน)
 
 ไฟล์ `CLAUDE.md` `GEMINI.md` `AGENTS.md` ที่ root เป็นตัวชี้เหมือนกันทั้ง 3 ไฟล์ — กฎจริงอยู่ที่ `.agents/AGENTS.md` ที่เดียว
